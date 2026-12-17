@@ -1,0 +1,12 @@
+# Optional: run Qdrant as a server so the MCP server and the CLI can use the same
+# database at the same time. Start with `make qdrant`, then set in .env:
+#   QDRANT_URL=http://localhost:6333
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports:
+      - "6333:6333" # REST + web dashboard at http://localhost:6333/dashboard
+      - "6334:6334" # gRPC
+    volumes:
+      - ./storage/qdrant_server:/qdrant/storage
+    restart: unless-stopped

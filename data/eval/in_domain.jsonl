@@ -1,0 +1,62 @@
+{"query": "Before I write any modeling code, what should I figure out first?", "expected_id": "ml_faq-01"}
+{"query": "Where do I begin when starting a new ML project?", "expected_id": "ml_faq-01"}
+{"query": "Why should I spend time fixing messy, duplicated records in my dataset?", "expected_id": "ml_faq-02"}
+{"query": "Do I need to rescale my inputs before training a KNN or SVM?", "expected_id": "ml_faq-03"}
+{"query": "Does feature scaling matter for random forests?", "expected_id": "ml_faq-03"}
+{"query": "Is it worth creating new input variables from the raw columns?", "expected_id": "ml_faq-04"}
+{"query": "My table has lots of empty cells. What can I do about them?", "expected_id": "ml_faq-05"}
+{"query": "What are good ways to fill in NaNs?", "expected_id": "ml_faq-05"}
+{"query": "Only 2% of my samples are fraud cases. Should I do anything about that?", "expected_id": "ml_faq-06"}
+{"query": "How can I deal with a skewed class distribution?", "expected_id": "ml_faq-06"}
+{"query": "Which methods help me decide which input columns to keep?", "expected_id": "ml_faq-07"}
+{"query": "Could adding every column I have actually hurt my model?", "expected_id": "ml_faq-08"}
+{"query": "How can I stop my model from memorizing the training data?", "expected_id": "ml_faq-09"}
+{"query": "What techniques reduce overfitting in neural networks?", "expected_id": "ml_faq-09"}
+{"query": "What is k-fold validation good for?", "expected_id": "ml_faq-10"}
+{"query": "Why not just evaluate on one holdout split?", "expected_id": "ml_faq-10"}
+{"query": "What percentage of my data should I hold out for testing?", "expected_id": "ml_faq-11"}
+{"query": "Is it worth searching for better settings like tree depth or the number of estimators?", "expected_id": "ml_faq-12"}
+{"query": "How should I optimize my model's configuration parameters?", "expected_id": "ml_faq-12"}
+{"query": "What role does each data split play: train, validation and test?", "expected_id": "ml_faq-13"}
+{"query": "My model scores badly even on the data it was trained on. What's wrong?", "expected_id": "ml_faq-14"}
+{"query": "How can I tell that my model generalizes poorly?", "expected_id": "ml_faq-15"}
+{"query": "Training loss keeps dropping but validation loss goes up. What does that mean?", "expected_id": "ml_faq-15"}
+{"query": "Do combinations of several models work better than a single one?", "expected_id": "ml_faq-16"}
+{"query": "Is a neural network the right choice for my small spreadsheet dataset?", "expected_id": "ml_faq-17"}
+{"query": "When are neural networks worth the extra cost?", "expected_id": "ml_faq-17"}
+{"query": "My validation score looks too good to be true. Could information be leaking from the target?", "expected_id": "ml_faq-18"}
+{"query": "Why must I fit the scaler only on the training data?", "expected_id": "ml_faq-18"}
+{"query": "Which metrics should I report for a regression model?", "expected_id": "ml_faq-19"}
+{"query": "Why do people care about explaining what a model has learned?", "expected_id": "ml_faq-20"}
+{"query": "How do I explain predictions to doctors who need to trust them?", "expected_id": "ml_faq-20"}
+{"query": "Can you explain the tradeoff between underfitting and overfitting in terms of model complexity?", "expected_id": "ml_faq-21"}
+{"query": "What does high variance mean for a model?", "expected_id": "ml_faq-21"}
+{"query": "What's the difference between lasso and ridge penalties?", "expected_id": "ml_faq-22"}
+{"query": "Why does L1 regularization produce sparse weights?", "expected_id": "ml_faq-22"}
+{"query": "My loss explodes at the start of training. Is my step size too big?", "expected_id": "ml_faq-23"}
+{"query": "How should I pick the step size for the Adam optimizer?", "expected_id": "ml_faq-23"}
+{"query": "What's the difference between SGD and mini-batch training?", "expected_id": "ml_faq-24"}
+{"query": "How do optimizers update model weights using the gradient?", "expected_id": "ml_faq-24"}
+{"query": "For cancer screening, should I care more about catching every case or about false alarms?", "expected_id": "ml_faq-25"}
+{"query": "When is recall more important than precision?", "expected_id": "ml_faq-25"}
+{"query": "How do I interpret an AUC of 0.5?", "expected_id": "ml_faq-26"}
+{"query": "What does the area under the receiver operating characteristic curve measure?", "expected_id": "ml_faq-26"}
+{"query": "Can I reuse a pretrained ImageNet network for my own small image dataset?", "expected_id": "ml_faq-27"}
+{"query": "What does fine-tuning a pretrained model mean?", "expected_id": "ml_faq-27"}
+{"query": "Why do deep networks use batchnorm layers?", "expected_id": "ml_faq-28"}
+{"query": "How do I turn string columns like 'city' into numbers for my model?", "expected_id": "ml_faq-29"}
+{"query": "What is one-hot encoding and when should I avoid it?", "expected_id": "ml_faq-29"}
+{"query": "How do I know when to stop training so I don't overtrain?", "expected_id": "ml_faq-30"}
+{"query": "What is patience in training callbacks?", "expected_id": "ml_faq-30"}
+{"query": "Why does nearest-neighbour search get worse with thousands of features?", "expected_id": "ml_faq-31"}
+{"query": "How can I compress many correlated features into a few components?", "expected_id": "ml_faq-32"}
+{"query": "How do I visualize high-dimensional data in 2D?", "expected_id": "ml_faq-32"}
+{"query": "How do I decide how many clusters to use?", "expected_id": "ml_faq-33"}
+{"query": "What are vector representations of words used for?", "expected_id": "ml_faq-34"}
+{"query": "What should I set up to keep an eye on a model after it goes live?", "expected_id": "ml_faq-35"}
+{"query": "My model's accuracy dropped months after launch. Could the input data have changed?", "expected_id": "ml_faq-36"}
+{"query": "How do I find and deal with extreme values in my data?", "expected_id": "ml_faq-37"}
+{"query": "How do I read a table of true positives and false negatives?", "expected_id": "ml_faq-38"}
+{"query": "How is XGBoost different from a random forest?", "expected_id": "ml_faq-39"}
+{"query": "How can a language model answer questions about my private documents without retraining?", "expected_id": "ml_faq-40"}
+{"query": "Why do chatbots look up documents in a vector database before answering?", "expected_id": "ml_faq-40"}

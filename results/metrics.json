@@ -1,0 +1,4015 @@
+{
+  "generated_at": "2026-12-17 19:17:42",
+  "environment": {
+    "python": "3.13.12",
+    "platform": "Darwin arm64",
+    "processor": "arm",
+    "packages": {
+      "fastembed": "0.10.0",
+      "qdrant-client": "1.20.1",
+      "mcp": "2.3.0"
+    }
+  },
+  "dataset": {
+    "knowledge_base_documents": 40,
+    "in_domain_queries": 62,
+    "out_of_domain_queries": 30,
+    "out_of_domain_general": 20,
+    "out_of_domain_near_domain": 10
+  },
+  "models": [
+    {
+      "model": "BAAI/bge-base-en-v1.5",
+      "dim": 768,
+      "model_load_s": 0.12,
+      "ingest_s": 1.36,
+      "chunks": 40,
+      "retrieval": [
+        {
+          "model": "BAAI/bge-base-en-v1.5",
+          "mode": "dense",
+          "hit@1": 0.7741935483870968,
+          "hit@3": 0.9032258064516129,
+          "hit@5": 0.9516129032258065,
+          "mrr@10": 0.8520161290322581,
+          "latency_p50_ms": 9.01,
+          "latency_p95_ms": 11.15,
+          "misses_at_1": [
+            {
+              "query": "Does feature scaling matter for random forests?",
+              "expected": "ml_faq-03",
+              "got": [
+                "ml_faq-16",
+                "ml_faq-03",
+                "ml_faq-08"
+              ]
+            },
+            {
+              "query": "Is it worth creating new input variables from the raw columns?",
+              "expected": "ml_faq-04",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-12",
+                "ml_faq-02"
+              ]
+            },
+            {
+              "query": "What are good ways to fill in NaNs?",
+              "expected": "ml_faq-05",
+              "got": [
+                "ml_faq-09",
+                "ml_faq-05",
+                "ml_faq-23"
+              ]
+            },
+            {
+              "query": "Why not just evaluate on one holdout split?",
+              "expected": "ml_faq-10",
+              "got": [
+                "ml_faq-11",
+                "ml_faq-10",
+                "ml_faq-08"
+              ]
+            },
+            {
+              "query": "Is it worth searching for better settings like tree depth or the number of estimators?",
+              "expected": "ml_faq-12",
+              "got": [
+                "ml_faq-09",
+                "ml_faq-16",
+                "ml_faq-17"
+              ]
+            },
+            {
+              "query": "What role does each data split play: train, validation and test?",
+              "expected": "ml_faq-13",
+              "got": [
+                "ml_faq-11",
+                "ml_faq-10",
+                "ml_faq-06"
+              ]
+            },
+            {
+              "query": "How can I tell that my model generalizes poorly?",
+              "expected": "ml_faq-15",
+              "got": [
+                "ml_faq-14",
+                "ml_faq-15",
+                "ml_faq-08"
+              ]
+            },
+            {
+              "query": "Training loss keeps dropping but validation loss goes up. What does that mean?",
+              "expected": "ml_faq-15",
+              "got": [
+                "ml_faq-14",
+                "ml_faq-15",
+                "ml_faq-13"
+              ]
+            },
+            {
+              "query": "My validation score looks too good to be true. Could information be leaking from the target?",
+              "expected": "ml_faq-18",
+              "got": [
+                "ml_faq-14",
+                "ml_faq-15",
+                "ml_faq-11"
+              ]
+            },
+            {
+              "query": "Why must I fit the scaler only on the training data?",
+              "expected": "ml_faq-18",
+              "got": [
+                "ml_faq-03",
+                "ml_faq-12",
+                "ml_faq-08"
+              ]
+            },
+            {
+              "query": "Can you explain the tradeoff between underfitting and overfitting in terms of model complexity?",
+              "expected": "ml_faq-21",
+              "got": [
+                "ml_faq-14",
+                "ml_faq-21",
+                "ml_faq-08"
+              ]
+            },
+            {
+              "query": "How do I turn string columns like 'city' into numbers for my model?",
+              "expected": "ml_faq-29",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-03",
+                "ml_faq-29"
+              ]
+            },
+            {
+              "query": "How can I compress many correlated features into a few components?",
+              "expected": "ml_faq-32",
+              "got": [
+                "ml_faq-07",
+                "ml_faq-32",
+                "ml_faq-08"
+              ]
+            },
+            {
+              "query": "My model's accuracy dropped months after launch. Could the input data have changed?",
+              "expected": "ml_faq-36",
+              "got": [
+                "ml_faq-14",
+                "ml_faq-12",
+                "ml_faq-06"
+              ]
+            }
+          ]
+        },
+        {
+          "model": "BAAI/bge-base-en-v1.5",
+          "mode": "sparse",
+          "hit@1": 0.5645161290322581,
+          "hit@3": 0.7258064516129032,
+          "hit@5": 0.7580645161290323,
+          "mrr@10": 0.6528609831029186,
+          "latency_p50_ms": 9.38,
+          "latency_p95_ms": 11.67,
+          "misses_at_1": [
+            {
+              "query": "Where do I begin when starting a new ML project?",
+              "expected": "ml_faq-01",
+              "got": [
+                "ml_faq-27",
+                "ml_faq-02",
+                "ml_faq-32"
+              ]
+            },
+            {
+              "query": "Does feature scaling matter for random forests?",
+              "expected": "ml_faq-03",
+              "got": [
+                "ml_faq-16",
+                "ml_faq-39",
+                "ml_faq-03"
+              ]
+            },
+            {
+              "query": "Is it worth creating new input variables from the raw columns?",
+              "expected": "ml_faq-04",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-27",
+                "ml_faq-36"
+              ]
+            },
+            {
+              "query": "My table has lots of empty cells. What can I do about them?",
+              "expected": "ml_faq-05",
+              "got": [
+                "ml_faq-38"
+              ]
+            },
+            {
+              "query": "What are good ways to fill in NaNs?",
+              "expected": "ml_faq-05",
+              "got": [
+                "ml_faq-08",
+                "ml_faq-11"
+              ]
+            },
+            {
+              "query": "Only 2% of my samples are fraud cases. Should I do anything about that?",
+              "expected": "ml_faq-06",
+              "got": [
+                "ml_faq-21",
+                "ml_faq-39"
+              ]
+            },
+            {
+              "query": "How can I deal with a skewed class distribution?",
+              "expected": "ml_faq-06",
+              "got": [
+                "ml_faq-36",
+                "ml_faq-06",
+                "ml_faq-38"
+              ]
+            },
+            {
+              "query": "Which methods help me decide which input columns to keep?",
+              "expected": "ml_faq-07",
+              "got": [
+                "ml_faq-37",
+                "ml_faq-31",
+                "ml_faq-05"
+              ]
+            },
+            {
+              "query": "Could adding every column I have actually hurt my model?",
+              "expected": "ml_faq-08",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-38",
+                "ml_faq-35"
+              ]
+            },
+            {
+              "query": "Why not just evaluate on one holdout split?",
+              "expected": "ml_faq-10",
+              "got": [
+                "ml_faq-11",
+                "ml_faq-10",
+                "ml_faq-18"
+              ]
+            },
+            {
+              "query": "What percentage of my data should I hold out for testing?",
+              "expected": "ml_faq-11",
+              "got": [
+                "ml_faq-15",
+                "ml_faq-36",
+                "ml_faq-12"
+              ]
+            },
+            {
+              "query": "Is it worth searching for better settings like tree depth or the number of estimators?",
+              "expected": "ml_faq-12",
+              "got": [
+                "ml_faq-13",
+                "ml_faq-30",
+                "ml_faq-12"
+              ]
+            },
+            {
+              "query": "What role does each data split play: train, validation and test?",
+              "expected": "ml_faq-13",
+              "got": [
+                "ml_faq-10",
+                "ml_faq-11",
+                "ml_faq-15"
+              ]
+            },
+            {
+              "query": "My model scores badly even on the data it was trained on. What's wrong?",
+              "expected": "ml_faq-14",
+              "got": [
+                "ml_faq-37",
+                "ml_faq-25",
+                "ml_faq-33"
+              ]
+            },
+            {
+              "query": "Training loss keeps dropping but validation loss goes up. What does that mean?",
+              "expected": "ml_faq-15",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-37",
+                "ml_faq-15"
+              ]
+            },
+            {
+              "query": "Is a neural network the right choice for my small spreadsheet dataset?",
+              "expected": "ml_faq-17",
+              "got": [
+                "ml_faq-30",
+                "ml_faq-17",
+                "ml_faq-03"
+              ]
+            },
+            {
+              "query": "When are neural networks worth the extra cost?",
+              "expected": "ml_faq-17",
+              "got": [
+                "ml_faq-30",
+                "ml_faq-03",
+                "ml_faq-25"
+              ]
+            },
+            {
+              "query": "What does high variance mean for a model?",
+              "expected": "ml_faq-21",
+              "got": [
+                "ml_faq-03",
+                "ml_faq-33",
+                "ml_faq-28"
+              ]
+            },
+            {
+              "query": "How should I pick the step size for the Adam optimizer?",
+              "expected": "ml_faq-23",
+              "got": [
+                "ml_faq-24",
+                "ml_faq-12",
+                "ml_faq-19"
+              ]
+            },
+            {
+              "query": "What's the difference between SGD and mini-batch training?",
+              "expected": "ml_faq-24",
+              "got": [
+                "ml_faq-28",
+                "ml_faq-24",
+                "ml_faq-13"
+              ]
+            },
+            {
+              "query": "How do optimizers update model weights using the gradient?",
+              "expected": "ml_faq-24",
+              "got": [
+                "ml_faq-12",
+                "ml_faq-24",
+                "ml_faq-16"
+              ]
+            },
+            {
+              "query": "How do I turn string columns like 'city' into numbers for my model?",
+              "expected": "ml_faq-29",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-30",
+                "ml_faq-31"
+              ]
+            },
+            {
+              "query": "How do I know when to stop training so I don't overtrain?",
+              "expected": "ml_faq-30",
+              "got": [
+                "ml_faq-14",
+                "ml_faq-30",
+                "ml_faq-09"
+              ]
+            },
+            {
+              "query": "Why does nearest-neighbour search get worse with thousands of features?",
+              "expected": "ml_faq-31",
+              "got": [
+                "ml_faq-33",
+                "ml_faq-12",
+                "ml_faq-34"
+              ]
+            },
+            {
+              "query": "How do I decide how many clusters to use?",
+              "expected": "ml_faq-33",
+              "got": [
+                "ml_faq-29",
+                "ml_faq-33",
+                "ml_faq-37"
+              ]
+            },
+            {
+              "query": "What should I set up to keep an eye on a model after it goes live?",
+              "expected": "ml_faq-35",
+              "got": [
+                "ml_faq-37",
+                "ml_faq-36",
+                "ml_faq-13"
+              ]
+            },
+            {
+              "query": "How do I find and deal with extreme values in my data?",
+              "expected": "ml_faq-37",
+              "got": [
+                "ml_faq-02",
+                "ml_faq-05",
+                "ml_faq-07"
+              ]
+            }
+          ]
+        },
+        {
+          "model": "BAAI/bge-base-en-v1.5",
+          "mode": "hybrid",
+          "hit@1": 0.7580645161290323,
+          "hit@3": 0.9354838709677419,
+          "hit@5": 0.967741935483871,
+          "mrr@10": 0.8500640040962621,
+          "latency_p50_ms": 9.78,
+          "latency_p95_ms": 11.95,
+          "misses_at_1": [
+            {
+              "query": "Where do I begin when starting a new ML project?",
+              "expected": "ml_faq-01",
+              "got": [
+                "ml_faq-02",
+                "ml_faq-27",
+                "ml_faq-01"
+              ]
+            },
+            {
+              "query": "Does feature scaling matter for random forests?",
+              "expected": "ml_faq-03",
+              "got": [
+                "ml_faq-16",
+                "ml_faq-03",
+                "ml_faq-39"
+              ]
+            },
+            {
+              "query": "Is it worth creating new input variables from the raw columns?",
+              "expected": "ml_faq-04",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-27",
+                "ml_faq-12"
+              ]
+            },
+            {
+              "query": "My table has lots of empty cells. What can I do about them?",
+              "expected": "ml_faq-05",
+              "got": [
+                "ml_faq-38",
+                "ml_faq-05",
+                "ml_faq-02"
+              ]
+            },
+            {
+              "query": "What are good ways to fill in NaNs?",
+              "expected": "ml_faq-05",
+              "got": [
+                "ml_faq-08",
+                "ml_faq-09",
+                "ml_faq-11"
+              ]
+            },
+            {
+              "query": "Which methods help me decide which input columns to keep?",
+              "expected": "ml_faq-07",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-07",
+                "ml_faq-37"
+              ]
+            },
+            {
+              "query": "Could adding every column I have actually hurt my model?",
+              "expected": "ml_faq-08",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-08",
+                "ml_faq-16"
+              ]
+            },
+            {
+              "query": "Why not just evaluate on one holdout split?",
+              "expected": "ml_faq-10",
+              "got": [
+                "ml_faq-11",
+                "ml_faq-10",
+                "ml_faq-18"
+              ]
+            },
+            {
+              "query": "Is it worth searching for better settings like tree depth or the number of estimators?",
+              "expected": "ml_faq-12",
+              "got": [
+                "ml_faq-09",
+                "ml_faq-13",
+                "ml_faq-16"
+              ]
+            },
+            {
+              "query": "What role does each data split play: train, validation and test?",
+              "expected": "ml_faq-13",
+              "got": [
+                "ml_faq-11",
+                "ml_faq-10",
+                "ml_faq-13"
+              ]
+            },
+            {
+              "query": "What does high variance mean for a model?",
+              "expected": "ml_faq-21",
+              "got": [
+                "ml_faq-03",
+                "ml_faq-21",
+                "ml_faq-16"
+              ]
+            },
+            {
+              "query": "How should I pick the step size for the Adam optimizer?",
+              "expected": "ml_faq-23",
+              "got": [
+                "ml_faq-24",
+                "ml_faq-23",
+                "ml_faq-12"
+              ]
+            },
+            {
+              "query": "How do I turn string columns like 'city' into numbers for my model?",
+              "expected": "ml_faq-29",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-03",
+                "ml_faq-30"
+              ]
+            },
+            {
+              "query": "How can I compress many correlated features into a few components?",
+              "expected": "ml_faq-32",
+              "got": [
+                "ml_faq-07",
+                "ml_faq-32",
+                "ml_faq-29"
+              ]
+            },
+            {
+              "query": "How do I find and deal with extreme values in my data?",
+              "expected": "ml_faq-37",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-02",
+                "ml_faq-37"
+              ]
+            }
+          ]
+        }
+      ],
+      "routing": {
+        "threshold": 0.6,
+        "dev_sweep": [
+          {
+            "threshold": 0.3,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.31,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.32,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.33,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.34,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.35,
+            "kb_recall": 1.0,
+            "web_recall": 0.06666666666666667,
+            "balanced_accuracy": 0.5333333333333333,
+            "accuracy": 0.6956521739130435
+          },
+          {
+            "threshold": 0.36,
+            "kb_recall": 1.0,
+            "web_recall": 0.06666666666666667,
+            "balanced_accuracy": 0.5333333333333333,
+            "accuracy": 0.6956521739130435
+          },
+          {
+            "threshold": 0.37,
+            "kb_recall": 1.0,
+            "web_recall": 0.13333333333333333,
+            "balanced_accuracy": 0.5666666666666667,
+            "accuracy": 0.717391304347826
+          },
+          {
+            "threshold": 0.38,
+            "kb_recall": 1.0,
+            "web_recall": 0.13333333333333333,
+            "balanced_accuracy": 0.5666666666666667,
+            "accuracy": 0.717391304347826
+          },
+          {
+            "threshold": 0.39,
+            "kb_recall": 1.0,
+            "web_recall": 0.13333333333333333,
+            "balanced_accuracy": 0.5666666666666667,
+            "accuracy": 0.717391304347826
+          },
+          {
+            "threshold": 0.4,
+            "kb_recall": 1.0,
+            "web_recall": 0.26666666666666666,
+            "balanced_accuracy": 0.6333333333333333,
+            "accuracy": 0.7608695652173914
+          },
+          {
+            "threshold": 0.41,
+            "kb_recall": 1.0,
+            "web_recall": 0.4,
+            "balanced_accuracy": 0.7,
+            "accuracy": 0.8043478260869565
+          },
+          {
+            "threshold": 0.42,
+            "kb_recall": 1.0,
+            "web_recall": 0.4666666666666667,
+            "balanced_accuracy": 0.7333333333333334,
+            "accuracy": 0.8260869565217391
+          },
+          {
+            "threshold": 0.43,
+            "kb_recall": 1.0,
+            "web_recall": 0.5333333333333333,
+            "balanced_accuracy": 0.7666666666666666,
+            "accuracy": 0.8478260869565217
+          },
+          {
+            "threshold": 0.44,
+            "kb_recall": 1.0,
+            "web_recall": 0.6,
+            "balanced_accuracy": 0.8,
+            "accuracy": 0.8695652173913043
+          },
+          {
+            "threshold": 0.45,
+            "kb_recall": 1.0,
+            "web_recall": 0.6666666666666666,
+            "balanced_accuracy": 0.8333333333333333,
+            "accuracy": 0.8913043478260869
+          },
+          {
+            "threshold": 0.46,
+            "kb_recall": 1.0,
+            "web_recall": 0.7333333333333333,
+            "balanced_accuracy": 0.8666666666666667,
+            "accuracy": 0.9130434782608695
+          },
+          {
+            "threshold": 0.47,
+            "kb_recall": 1.0,
+            "web_recall": 0.7333333333333333,
+            "balanced_accuracy": 0.8666666666666667,
+            "accuracy": 0.9130434782608695
+          },
+          {
+            "threshold": 0.48,
+            "kb_recall": 1.0,
+            "web_recall": 0.7333333333333333,
+            "balanced_accuracy": 0.8666666666666667,
+            "accuracy": 0.9130434782608695
+          },
+          {
+            "threshold": 0.49,
+            "kb_recall": 1.0,
+            "web_recall": 0.7333333333333333,
+            "balanced_accuracy": 0.8666666666666667,
+            "accuracy": 0.9130434782608695
+          },
+          {
+            "threshold": 0.5,
+            "kb_recall": 1.0,
+            "web_recall": 0.7333333333333333,
+            "balanced_accuracy": 0.8666666666666667,
+            "accuracy": 0.9130434782608695
+          },
+          {
+            "threshold": 0.51,
+            "kb_recall": 1.0,
+            "web_recall": 0.7333333333333333,
+            "balanced_accuracy": 0.8666666666666667,
+            "accuracy": 0.9130434782608695
+          },
+          {
+            "threshold": 0.52,
+            "kb_recall": 1.0,
+            "web_recall": 0.8,
+            "balanced_accuracy": 0.9,
+            "accuracy": 0.9347826086956522
+          },
+          {
+            "threshold": 0.53,
+            "kb_recall": 1.0,
+            "web_recall": 0.8,
+            "balanced_accuracy": 0.9,
+            "accuracy": 0.9347826086956522
+          },
+          {
+            "threshold": 0.54,
+            "kb_recall": 1.0,
+            "web_recall": 0.8666666666666667,
+            "balanced_accuracy": 0.9333333333333333,
+            "accuracy": 0.9565217391304348
+          },
+          {
+            "threshold": 0.55,
+            "kb_recall": 1.0,
+            "web_recall": 0.8666666666666667,
+            "balanced_accuracy": 0.9333333333333333,
+            "accuracy": 0.9565217391304348
+          },
+          {
+            "threshold": 0.56,
+            "kb_recall": 1.0,
+            "web_recall": 0.8666666666666667,
+            "balanced_accuracy": 0.9333333333333333,
+            "accuracy": 0.9565217391304348
+          },
+          {
+            "threshold": 0.57,
+            "kb_recall": 1.0,
+            "web_recall": 0.8666666666666667,
+            "balanced_accuracy": 0.9333333333333333,
+            "accuracy": 0.9565217391304348
+          },
+          {
+            "threshold": 0.58,
+            "kb_recall": 0.9354838709677419,
+            "web_recall": 0.9333333333333333,
+            "balanced_accuracy": 0.9344086021505376,
+            "accuracy": 0.9347826086956522
+          },
+          {
+            "threshold": 0.59,
+            "kb_recall": 0.8709677419354839,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.935483870967742,
+            "accuracy": 0.9130434782608695
+          },
+          {
+            "threshold": 0.6,
+            "kb_recall": 0.8709677419354839,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.935483870967742,
+            "accuracy": 0.9130434782608695
+          },
+          {
+            "threshold": 0.61,
+            "kb_recall": 0.8387096774193549,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.9193548387096775,
+            "accuracy": 0.8913043478260869
+          },
+          {
+            "threshold": 0.62,
+            "kb_recall": 0.8387096774193549,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.9193548387096775,
+            "accuracy": 0.8913043478260869
+          },
+          {
+            "threshold": 0.63,
+            "kb_recall": 0.7419354838709677,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.8709677419354839,
+            "accuracy": 0.8260869565217391
+          },
+          {
+            "threshold": 0.64,
+            "kb_recall": 0.6774193548387096,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.8387096774193548,
+            "accuracy": 0.782608695652174
+          },
+          {
+            "threshold": 0.65,
+            "kb_recall": 0.6451612903225806,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.8225806451612903,
+            "accuracy": 0.7608695652173914
+          },
+          {
+            "threshold": 0.66,
+            "kb_recall": 0.5483870967741935,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.7741935483870968,
+            "accuracy": 0.6956521739130435
+          },
+          {
+            "threshold": 0.67,
+            "kb_recall": 0.5161290322580645,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.7580645161290323,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.68,
+            "kb_recall": 0.45161290322580644,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.7258064516129032,
+            "accuracy": 0.6304347826086957
+          },
+          {
+            "threshold": 0.69,
+            "kb_recall": 0.45161290322580644,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.7258064516129032,
+            "accuracy": 0.6304347826086957
+          },
+          {
+            "threshold": 0.7,
+            "kb_recall": 0.3225806451612903,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6612903225806451,
+            "accuracy": 0.5434782608695652
+          },
+          {
+            "threshold": 0.71,
+            "kb_recall": 0.22580645161290322,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6129032258064516,
+            "accuracy": 0.4782608695652174
+          },
+          {
+            "threshold": 0.72,
+            "kb_recall": 0.1935483870967742,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5967741935483871,
+            "accuracy": 0.45652173913043476
+          },
+          {
+            "threshold": 0.73,
+            "kb_recall": 0.1935483870967742,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5967741935483871,
+            "accuracy": 0.45652173913043476
+          },
+          {
+            "threshold": 0.74,
+            "kb_recall": 0.16129032258064516,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5806451612903226,
+            "accuracy": 0.43478260869565216
+          },
+          {
+            "threshold": 0.75,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.76,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.77,
+            "kb_recall": 0.06451612903225806,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.532258064516129,
+            "accuracy": 0.3695652173913043
+          },
+          {
+            "threshold": 0.78,
+            "kb_recall": 0.06451612903225806,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.532258064516129,
+            "accuracy": 0.3695652173913043
+          },
+          {
+            "threshold": 0.79,
+            "kb_recall": 0.03225806451612903,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5161290322580645,
+            "accuracy": 0.34782608695652173
+          },
+          {
+            "threshold": 0.8,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.81,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.82,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.83,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.84,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.85,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.86,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.87,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.88,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.89,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.9,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.91,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.92,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.93,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.94,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.95,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          }
+        ],
+        "test": {
+          "threshold": 0.6,
+          "kb_recall": 0.9354838709677419,
+          "web_recall": 1.0,
+          "balanced_accuracy": 0.967741935483871,
+          "accuracy": 0.9565217391304348,
+          "web_recall_general": 1.0,
+          "web_recall_near_domain": 1.0
+        },
+        "confidence_in_domain": [
+          0.6586,
+          0.6792,
+          0.6928,
+          0.7721,
+          0.7084,
+          0.602,
+          0.5776,
+          0.6229,
+          0.5827,
+          0.6901,
+          0.6061,
+          0.6165,
+          0.6548,
+          0.7955,
+          0.7668,
+          0.5867,
+          0.6383,
+          0.6528,
+          0.6771,
+          0.7053,
+          0.735,
+          0.7096,
+          0.6978,
+          0.7677,
+          0.6621,
+          0.7277,
+          0.6288,
+          0.6468,
+          0.7473,
+          0.7028,
+          0.5714,
+          0.7428,
+          0.6984,
+          0.8059,
+          0.7851,
+          0.5825,
+          0.678,
+          0.7537,
+          0.7009,
+          0.6207,
+          0.7928,
+          0.701,
+          0.7005,
+          0.6484,
+          0.719,
+          0.7504,
+          0.5874,
+          0.6723,
+          0.6504,
+          0.6058,
+          0.6924,
+          0.6368,
+          0.6205,
+          0.6677,
+          0.7439,
+          0.6939,
+          0.6484,
+          0.6589,
+          0.6399,
+          0.7372,
+          0.625,
+          0.6921
+        ],
+        "confidence_out_of_domain": [
+          0.3912,
+          0.3589,
+          0.4505,
+          0.4298,
+          0.4337,
+          0.3875,
+          0.3949,
+          0.3944,
+          0.3652,
+          0.3648,
+          0.4,
+          0.3987,
+          0.3418,
+          0.464,
+          0.4185,
+          0.3993,
+          0.4098,
+          0.4998,
+          0.428,
+          0.4043,
+          0.586,
+          0.4473,
+          0.447,
+          0.4615,
+          0.533,
+          0.5374,
+          0.5137,
+          0.4706,
+          0.5783,
+          0.5749
+        ],
+        "out_of_domain_categories": [
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain"
+        ]
+      }
+    },
+    {
+      "model": "BAAI/bge-small-en-v1.5",
+      "dim": 384,
+      "model_load_s": 0.09,
+      "ingest_s": 0.35,
+      "chunks": 40,
+      "retrieval": [
+        {
+          "model": "BAAI/bge-small-en-v1.5",
+          "mode": "dense",
+          "hit@1": 0.6935483870967742,
+          "hit@3": 0.8870967741935484,
+          "hit@5": 0.9354838709677419,
+          "mrr@10": 0.8017921146953405,
+          "latency_p50_ms": 3.08,
+          "latency_p95_ms": 3.88,
+          "misses_at_1": [
+            {
+              "query": "Does feature scaling matter for random forests?",
+              "expected": "ml_faq-03",
+              "got": [
+                "ml_faq-16",
+                "ml_faq-03",
+                "ml_faq-08"
+              ]
+            },
+            {
+              "query": "Is it worth creating new input variables from the raw columns?",
+              "expected": "ml_faq-04",
+              "got": [
+                "ml_faq-12",
+                "ml_faq-08",
+                "ml_faq-02"
+              ]
+            },
+            {
+              "query": "What are good ways to fill in NaNs?",
+              "expected": "ml_faq-05",
+              "got": [
+                "ml_faq-09",
+                "ml_faq-05",
+                "ml_faq-12"
+              ]
+            },
+            {
+              "query": "Which methods help me decide which input columns to keep?",
+              "expected": "ml_faq-07",
+              "got": [
+                "ml_faq-12",
+                "ml_faq-09",
+                "ml_faq-05"
+              ]
+            },
+            {
+              "query": "Why not just evaluate on one holdout split?",
+              "expected": "ml_faq-10",
+              "got": [
+                "ml_faq-11",
+                "ml_faq-10",
+                "ml_faq-08"
+              ]
+            },
+            {
+              "query": "Is it worth searching for better settings like tree depth or the number of estimators?",
+              "expected": "ml_faq-12",
+              "got": [
+                "ml_faq-09",
+                "ml_faq-08",
+                "ml_faq-12"
+              ]
+            },
+            {
+              "query": "What role does each data split play: train, validation and test?",
+              "expected": "ml_faq-13",
+              "got": [
+                "ml_faq-10",
+                "ml_faq-11",
+                "ml_faq-13"
+              ]
+            },
+            {
+              "query": "How can I tell that my model generalizes poorly?",
+              "expected": "ml_faq-15",
+              "got": [
+                "ml_faq-14",
+                "ml_faq-15",
+                "ml_faq-08"
+              ]
+            },
+            {
+              "query": "Do combinations of several models work better than a single one?",
+              "expected": "ml_faq-16",
+              "got": [
+                "ml_faq-08",
+                "ml_faq-16",
+                "ml_faq-14"
+              ]
+            },
+            {
+              "query": "Is a neural network the right choice for my small spreadsheet dataset?",
+              "expected": "ml_faq-17",
+              "got": [
+                "ml_faq-16",
+                "ml_faq-17",
+                "ml_faq-09"
+              ]
+            },
+            {
+              "query": "When are neural networks worth the extra cost?",
+              "expected": "ml_faq-17",
+              "got": [
+                "ml_faq-08",
+                "ml_faq-17",
+                "ml_faq-09"
+              ]
+            },
+            {
+              "query": "My validation score looks too good to be true. Could information be leaking from the target?",
+              "expected": "ml_faq-18",
+              "got": [
+                "ml_faq-15",
+                "ml_faq-14",
+                "ml_faq-25"
+              ]
+            },
+            {
+              "query": "Why must I fit the scaler only on the training data?",
+              "expected": "ml_faq-18",
+              "got": [
+                "ml_faq-08",
+                "ml_faq-03",
+                "ml_faq-15"
+              ]
+            },
+            {
+              "query": "How do I explain predictions to doctors who need to trust them?",
+              "expected": "ml_faq-20",
+              "got": [
+                "ml_faq-01",
+                "ml_faq-20",
+                "ml_faq-15"
+              ]
+            },
+            {
+              "query": "Can you explain the tradeoff between underfitting and overfitting in terms of model complexity?",
+              "expected": "ml_faq-21",
+              "got": [
+                "ml_faq-08",
+                "ml_faq-14",
+                "ml_faq-09"
+              ]
+            },
+            {
+              "query": "My loss explodes at the start of training. Is my step size too big?",
+              "expected": "ml_faq-23",
+              "got": [
+                "ml_faq-15",
+                "ml_faq-23",
+                "ml_faq-14"
+              ]
+            },
+            {
+              "query": "What does fine-tuning a pretrained model mean?",
+              "expected": "ml_faq-27",
+              "got": [
+                "ml_faq-08",
+                "ml_faq-27",
+                "ml_faq-12"
+              ]
+            },
+            {
+              "query": "My model's accuracy dropped months after launch. Could the input data have changed?",
+              "expected": "ml_faq-36",
+              "got": [
+                "ml_faq-14",
+                "ml_faq-15",
+                "ml_faq-08"
+              ]
+            },
+            {
+              "query": "How do I find and deal with extreme values in my data?",
+              "expected": "ml_faq-37",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-12",
+                "ml_faq-09"
+              ]
+            }
+          ]
+        },
+        {
+          "model": "BAAI/bge-small-en-v1.5",
+          "mode": "hybrid",
+          "hit@1": 0.7096774193548387,
+          "hit@3": 0.9193548387096774,
+          "hit@5": 0.9516129032258065,
+          "mrr@10": 0.8190860215053763,
+          "latency_p50_ms": 3.66,
+          "latency_p95_ms": 4.35,
+          "misses_at_1": [
+            {
+              "query": "Where do I begin when starting a new ML project?",
+              "expected": "ml_faq-01",
+              "got": [
+                "ml_faq-27",
+                "ml_faq-01",
+                "ml_faq-02"
+              ]
+            },
+            {
+              "query": "Does feature scaling matter for random forests?",
+              "expected": "ml_faq-03",
+              "got": [
+                "ml_faq-16",
+                "ml_faq-03",
+                "ml_faq-39"
+              ]
+            },
+            {
+              "query": "Is it worth creating new input variables from the raw columns?",
+              "expected": "ml_faq-04",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-12",
+                "ml_faq-27"
+              ]
+            },
+            {
+              "query": "My table has lots of empty cells. What can I do about them?",
+              "expected": "ml_faq-05",
+              "got": [
+                "ml_faq-38",
+                "ml_faq-05",
+                "ml_faq-09"
+              ]
+            },
+            {
+              "query": "What are good ways to fill in NaNs?",
+              "expected": "ml_faq-05",
+              "got": [
+                "ml_faq-08",
+                "ml_faq-09",
+                "ml_faq-11"
+              ]
+            },
+            {
+              "query": "Which methods help me decide which input columns to keep?",
+              "expected": "ml_faq-07",
+              "got": [
+                "ml_faq-37",
+                "ml_faq-12",
+                "ml_faq-05"
+              ]
+            },
+            {
+              "query": "Could adding every column I have actually hurt my model?",
+              "expected": "ml_faq-08",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-08",
+                "ml_faq-14"
+              ]
+            },
+            {
+              "query": "Why not just evaluate on one holdout split?",
+              "expected": "ml_faq-10",
+              "got": [
+                "ml_faq-11",
+                "ml_faq-10",
+                "ml_faq-18"
+              ]
+            },
+            {
+              "query": "What percentage of my data should I hold out for testing?",
+              "expected": "ml_faq-11",
+              "got": [
+                "ml_faq-15",
+                "ml_faq-11",
+                "ml_faq-12"
+              ]
+            },
+            {
+              "query": "Is it worth searching for better settings like tree depth or the number of estimators?",
+              "expected": "ml_faq-12",
+              "got": [
+                "ml_faq-09",
+                "ml_faq-12",
+                "ml_faq-13"
+              ]
+            },
+            {
+              "query": "What role does each data split play: train, validation and test?",
+              "expected": "ml_faq-13",
+              "got": [
+                "ml_faq-10",
+                "ml_faq-11",
+                "ml_faq-13"
+              ]
+            },
+            {
+              "query": "When are neural networks worth the extra cost?",
+              "expected": "ml_faq-17",
+              "got": [
+                "ml_faq-30",
+                "ml_faq-08",
+                "ml_faq-03"
+              ]
+            },
+            {
+              "query": "How do I explain predictions to doctors who need to trust them?",
+              "expected": "ml_faq-20",
+              "got": [
+                "ml_faq-01",
+                "ml_faq-20",
+                "ml_faq-38"
+              ]
+            },
+            {
+              "query": "Can you explain the tradeoff between underfitting and overfitting in terms of model complexity?",
+              "expected": "ml_faq-21",
+              "got": [
+                "ml_faq-08",
+                "ml_faq-21",
+                "ml_faq-14"
+              ]
+            },
+            {
+              "query": "What does high variance mean for a model?",
+              "expected": "ml_faq-21",
+              "got": [
+                "ml_faq-03",
+                "ml_faq-21",
+                "ml_faq-15"
+              ]
+            },
+            {
+              "query": "How should I pick the step size for the Adam optimizer?",
+              "expected": "ml_faq-23",
+              "got": [
+                "ml_faq-24",
+                "ml_faq-23",
+                "ml_faq-12"
+              ]
+            },
+            {
+              "query": "How do I turn string columns like 'city' into numbers for my model?",
+              "expected": "ml_faq-29",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-29",
+                "ml_faq-07"
+              ]
+            },
+            {
+              "query": "How do I find and deal with extreme values in my data?",
+              "expected": "ml_faq-37",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-02",
+                "ml_faq-12"
+              ]
+            }
+          ]
+        }
+      ],
+      "routing": {
+        "threshold": 0.58,
+        "dev_sweep": [
+          {
+            "threshold": 0.3,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.31,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.32,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.33,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.34,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.35,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.36,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.37,
+            "kb_recall": 1.0,
+            "web_recall": 0.06666666666666667,
+            "balanced_accuracy": 0.5333333333333333,
+            "accuracy": 0.6956521739130435
+          },
+          {
+            "threshold": 0.38,
+            "kb_recall": 1.0,
+            "web_recall": 0.06666666666666667,
+            "balanced_accuracy": 0.5333333333333333,
+            "accuracy": 0.6956521739130435
+          },
+          {
+            "threshold": 0.39,
+            "kb_recall": 1.0,
+            "web_recall": 0.06666666666666667,
+            "balanced_accuracy": 0.5333333333333333,
+            "accuracy": 0.6956521739130435
+          },
+          {
+            "threshold": 0.4,
+            "kb_recall": 1.0,
+            "web_recall": 0.13333333333333333,
+            "balanced_accuracy": 0.5666666666666667,
+            "accuracy": 0.717391304347826
+          },
+          {
+            "threshold": 0.41,
+            "kb_recall": 1.0,
+            "web_recall": 0.13333333333333333,
+            "balanced_accuracy": 0.5666666666666667,
+            "accuracy": 0.717391304347826
+          },
+          {
+            "threshold": 0.42,
+            "kb_recall": 1.0,
+            "web_recall": 0.13333333333333333,
+            "balanced_accuracy": 0.5666666666666667,
+            "accuracy": 0.717391304347826
+          },
+          {
+            "threshold": 0.43,
+            "kb_recall": 1.0,
+            "web_recall": 0.2,
+            "balanced_accuracy": 0.6,
+            "accuracy": 0.7391304347826086
+          },
+          {
+            "threshold": 0.44,
+            "kb_recall": 1.0,
+            "web_recall": 0.3333333333333333,
+            "balanced_accuracy": 0.6666666666666666,
+            "accuracy": 0.782608695652174
+          },
+          {
+            "threshold": 0.45,
+            "kb_recall": 1.0,
+            "web_recall": 0.3333333333333333,
+            "balanced_accuracy": 0.6666666666666666,
+            "accuracy": 0.782608695652174
+          },
+          {
+            "threshold": 0.46,
+            "kb_recall": 1.0,
+            "web_recall": 0.4666666666666667,
+            "balanced_accuracy": 0.7333333333333334,
+            "accuracy": 0.8260869565217391
+          },
+          {
+            "threshold": 0.47,
+            "kb_recall": 1.0,
+            "web_recall": 0.6,
+            "balanced_accuracy": 0.8,
+            "accuracy": 0.8695652173913043
+          },
+          {
+            "threshold": 0.48,
+            "kb_recall": 1.0,
+            "web_recall": 0.6666666666666666,
+            "balanced_accuracy": 0.8333333333333333,
+            "accuracy": 0.8913043478260869
+          },
+          {
+            "threshold": 0.49,
+            "kb_recall": 1.0,
+            "web_recall": 0.6666666666666666,
+            "balanced_accuracy": 0.8333333333333333,
+            "accuracy": 0.8913043478260869
+          },
+          {
+            "threshold": 0.5,
+            "kb_recall": 1.0,
+            "web_recall": 0.6666666666666666,
+            "balanced_accuracy": 0.8333333333333333,
+            "accuracy": 0.8913043478260869
+          },
+          {
+            "threshold": 0.51,
+            "kb_recall": 1.0,
+            "web_recall": 0.6666666666666666,
+            "balanced_accuracy": 0.8333333333333333,
+            "accuracy": 0.8913043478260869
+          },
+          {
+            "threshold": 0.52,
+            "kb_recall": 1.0,
+            "web_recall": 0.6666666666666666,
+            "balanced_accuracy": 0.8333333333333333,
+            "accuracy": 0.8913043478260869
+          },
+          {
+            "threshold": 0.53,
+            "kb_recall": 1.0,
+            "web_recall": 0.6666666666666666,
+            "balanced_accuracy": 0.8333333333333333,
+            "accuracy": 0.8913043478260869
+          },
+          {
+            "threshold": 0.54,
+            "kb_recall": 1.0,
+            "web_recall": 0.6666666666666666,
+            "balanced_accuracy": 0.8333333333333333,
+            "accuracy": 0.8913043478260869
+          },
+          {
+            "threshold": 0.55,
+            "kb_recall": 1.0,
+            "web_recall": 0.7333333333333333,
+            "balanced_accuracy": 0.8666666666666667,
+            "accuracy": 0.9130434782608695
+          },
+          {
+            "threshold": 0.56,
+            "kb_recall": 1.0,
+            "web_recall": 0.7333333333333333,
+            "balanced_accuracy": 0.8666666666666667,
+            "accuracy": 0.9130434782608695
+          },
+          {
+            "threshold": 0.57,
+            "kb_recall": 1.0,
+            "web_recall": 0.8666666666666667,
+            "balanced_accuracy": 0.9333333333333333,
+            "accuracy": 0.9565217391304348
+          },
+          {
+            "threshold": 0.58,
+            "kb_recall": 1.0,
+            "web_recall": 0.8666666666666667,
+            "balanced_accuracy": 0.9333333333333333,
+            "accuracy": 0.9565217391304348
+          },
+          {
+            "threshold": 0.59,
+            "kb_recall": 1.0,
+            "web_recall": 0.8666666666666667,
+            "balanced_accuracy": 0.9333333333333333,
+            "accuracy": 0.9565217391304348
+          },
+          {
+            "threshold": 0.6,
+            "kb_recall": 0.9354838709677419,
+            "web_recall": 0.8666666666666667,
+            "balanced_accuracy": 0.9010752688172043,
+            "accuracy": 0.9130434782608695
+          },
+          {
+            "threshold": 0.61,
+            "kb_recall": 0.9032258064516129,
+            "web_recall": 0.9333333333333333,
+            "balanced_accuracy": 0.9182795698924731,
+            "accuracy": 0.9130434782608695
+          },
+          {
+            "threshold": 0.62,
+            "kb_recall": 0.9032258064516129,
+            "web_recall": 0.9333333333333333,
+            "balanced_accuracy": 0.9182795698924731,
+            "accuracy": 0.9130434782608695
+          },
+          {
+            "threshold": 0.63,
+            "kb_recall": 0.8709677419354839,
+            "web_recall": 0.9333333333333333,
+            "balanced_accuracy": 0.9021505376344086,
+            "accuracy": 0.8913043478260869
+          },
+          {
+            "threshold": 0.64,
+            "kb_recall": 0.8387096774193549,
+            "web_recall": 0.9333333333333333,
+            "balanced_accuracy": 0.886021505376344,
+            "accuracy": 0.8695652173913043
+          },
+          {
+            "threshold": 0.65,
+            "kb_recall": 0.8387096774193549,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.9193548387096775,
+            "accuracy": 0.8913043478260869
+          },
+          {
+            "threshold": 0.66,
+            "kb_recall": 0.7741935483870968,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.8870967741935484,
+            "accuracy": 0.8478260869565217
+          },
+          {
+            "threshold": 0.67,
+            "kb_recall": 0.7741935483870968,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.8870967741935484,
+            "accuracy": 0.8478260869565217
+          },
+          {
+            "threshold": 0.68,
+            "kb_recall": 0.7419354838709677,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.8709677419354839,
+            "accuracy": 0.8260869565217391
+          },
+          {
+            "threshold": 0.69,
+            "kb_recall": 0.6451612903225806,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.8225806451612903,
+            "accuracy": 0.7608695652173914
+          },
+          {
+            "threshold": 0.7,
+            "kb_recall": 0.6451612903225806,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.8225806451612903,
+            "accuracy": 0.7608695652173914
+          },
+          {
+            "threshold": 0.71,
+            "kb_recall": 0.6129032258064516,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.8064516129032258,
+            "accuracy": 0.7391304347826086
+          },
+          {
+            "threshold": 0.72,
+            "kb_recall": 0.5806451612903226,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.7903225806451613,
+            "accuracy": 0.717391304347826
+          },
+          {
+            "threshold": 0.73,
+            "kb_recall": 0.41935483870967744,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.7096774193548387,
+            "accuracy": 0.6086956521739131
+          },
+          {
+            "threshold": 0.74,
+            "kb_recall": 0.3548387096774194,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6774193548387097,
+            "accuracy": 0.5652173913043478
+          },
+          {
+            "threshold": 0.75,
+            "kb_recall": 0.3548387096774194,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6774193548387097,
+            "accuracy": 0.5652173913043478
+          },
+          {
+            "threshold": 0.76,
+            "kb_recall": 0.2903225806451613,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6451612903225806,
+            "accuracy": 0.5217391304347826
+          },
+          {
+            "threshold": 0.77,
+            "kb_recall": 0.1935483870967742,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5967741935483871,
+            "accuracy": 0.45652173913043476
+          },
+          {
+            "threshold": 0.78,
+            "kb_recall": 0.12903225806451613,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.564516129032258,
+            "accuracy": 0.41304347826086957
+          },
+          {
+            "threshold": 0.79,
+            "kb_recall": 0.12903225806451613,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.564516129032258,
+            "accuracy": 0.41304347826086957
+          },
+          {
+            "threshold": 0.8,
+            "kb_recall": 0.12903225806451613,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.564516129032258,
+            "accuracy": 0.41304347826086957
+          },
+          {
+            "threshold": 0.81,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.82,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.83,
+            "kb_recall": 0.06451612903225806,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.532258064516129,
+            "accuracy": 0.3695652173913043
+          },
+          {
+            "threshold": 0.84,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.85,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.86,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.87,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.88,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.89,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.9,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.91,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.92,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.93,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.94,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.95,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          }
+        ],
+        "test": {
+          "threshold": 0.58,
+          "kb_recall": 1.0,
+          "web_recall": 0.9333333333333333,
+          "balanced_accuracy": 0.9666666666666667,
+          "accuracy": 0.9782608695652174,
+          "web_recall_general": 1.0,
+          "web_recall_near_domain": 0.8
+        },
+        "confidence_in_domain": [
+          0.7588,
+          0.7505,
+          0.7268,
+          0.7938,
+          0.7744,
+          0.6505,
+          0.6032,
+          0.5995,
+          0.5905,
+          0.7119,
+          0.677,
+          0.6775,
+          0.7083,
+          0.8518,
+          0.834,
+          0.6258,
+          0.7212,
+          0.7058,
+          0.6861,
+          0.7793,
+          0.765,
+          0.7935,
+          0.7776,
+          0.7567,
+          0.6889,
+          0.6889,
+          0.7207,
+          0.7124,
+          0.8051,
+          0.7322,
+          0.6209,
+          0.7725,
+          0.7696,
+          0.8361,
+          0.8255,
+          0.6739,
+          0.7128,
+          0.7434,
+          0.7256,
+          0.6479,
+          0.8387,
+          0.7142,
+          0.7392,
+          0.6735,
+          0.7362,
+          0.7372,
+          0.5903,
+          0.7776,
+          0.6874,
+          0.6889,
+          0.7538,
+          0.7048,
+          0.6533,
+          0.6793,
+          0.7621,
+          0.6935,
+          0.7297,
+          0.6626,
+          0.6599,
+          0.7583,
+          0.6359,
+          0.6626
+        ],
+        "confidence_out_of_domain": [
+          0.3941,
+          0.4127,
+          0.5696,
+          0.4569,
+          0.4684,
+          0.3516,
+          0.4371,
+          0.3784,
+          0.4254,
+          0.4173,
+          0.4528,
+          0.4684,
+          0.369,
+          0.5399,
+          0.4769,
+          0.3841,
+          0.4379,
+          0.4904,
+          0.4594,
+          0.4353,
+          0.5418,
+          0.4333,
+          0.4666,
+          0.4839,
+          0.5621,
+          0.5608,
+          0.6008,
+          0.5152,
+          0.6494,
+          0.6333
+        ],
+        "out_of_domain_categories": [
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain"
+        ]
+      }
+    },
+    {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "dim": 384,
+      "model_load_s": 0.1,
+      "ingest_s": 0.09,
+      "chunks": 40,
+      "retrieval": [
+        {
+          "model": "sentence-transformers/all-MiniLM-L6-v2",
+          "mode": "dense",
+          "hit@1": 0.8387096774193549,
+          "hit@3": 0.9193548387096774,
+          "hit@5": 0.967741935483871,
+          "mrr@10": 0.8914426523297491,
+          "latency_p50_ms": 1.29,
+          "latency_p95_ms": 1.48,
+          "misses_at_1": [
+            {
+              "query": "Is it worth creating new input variables from the raw columns?",
+              "expected": "ml_faq-04",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-02",
+                "ml_faq-12"
+              ]
+            },
+            {
+              "query": "Only 2% of my samples are fraud cases. Should I do anything about that?",
+              "expected": "ml_faq-06",
+              "got": [
+                "ml_faq-25",
+                "ml_faq-06",
+                "ml_faq-02"
+              ]
+            },
+            {
+              "query": "How can I stop my model from memorizing the training data?",
+              "expected": "ml_faq-09",
+              "got": [
+                "ml_faq-27",
+                "ml_faq-09",
+                "ml_faq-18"
+              ]
+            },
+            {
+              "query": "What role does each data split play: train, validation and test?",
+              "expected": "ml_faq-13",
+              "got": [
+                "ml_faq-10",
+                "ml_faq-13",
+                "ml_faq-11"
+              ]
+            },
+            {
+              "query": "How can I tell that my model generalizes poorly?",
+              "expected": "ml_faq-15",
+              "got": [
+                "ml_faq-14",
+                "ml_faq-19",
+                "ml_faq-20"
+              ]
+            },
+            {
+              "query": "My loss explodes at the start of training. Is my step size too big?",
+              "expected": "ml_faq-23",
+              "got": [
+                "ml_faq-15",
+                "ml_faq-18",
+                "ml_faq-09"
+              ]
+            },
+            {
+              "query": "How do I turn string columns like 'city' into numbers for my model?",
+              "expected": "ml_faq-29",
+              "got": [
+                "ml_faq-07",
+                "ml_faq-05",
+                "ml_faq-03"
+              ]
+            },
+            {
+              "query": "How do I know when to stop training so I don't overtrain?",
+              "expected": "ml_faq-30",
+              "got": [
+                "ml_faq-15",
+                "ml_faq-09",
+                "ml_faq-30"
+              ]
+            },
+            {
+              "query": "How do I visualize high-dimensional data in 2D?",
+              "expected": "ml_faq-32",
+              "got": [
+                "ml_faq-31",
+                "ml_faq-32",
+                "ml_faq-34"
+              ]
+            },
+            {
+              "query": "My model's accuracy dropped months after launch. Could the input data have changed?",
+              "expected": "ml_faq-36",
+              "got": [
+                "ml_faq-14",
+                "ml_faq-15",
+                "ml_faq-18"
+              ]
+            }
+          ]
+        },
+        {
+          "model": "sentence-transformers/all-MiniLM-L6-v2",
+          "mode": "hybrid",
+          "hit@1": 0.7580645161290323,
+          "hit@3": 0.9354838709677419,
+          "hit@5": 0.967741935483871,
+          "mrr@10": 0.8463901689708141,
+          "latency_p50_ms": 1.85,
+          "latency_p95_ms": 2.1,
+          "misses_at_1": [
+            {
+              "query": "Where do I begin when starting a new ML project?",
+              "expected": "ml_faq-01",
+              "got": [
+                "ml_faq-27",
+                "ml_faq-02",
+                "ml_faq-01"
+              ]
+            },
+            {
+              "query": "Is it worth creating new input variables from the raw columns?",
+              "expected": "ml_faq-04",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-27",
+                "ml_faq-02"
+              ]
+            },
+            {
+              "query": "My table has lots of empty cells. What can I do about them?",
+              "expected": "ml_faq-05",
+              "got": [
+                "ml_faq-38",
+                "ml_faq-05",
+                "ml_faq-14"
+              ]
+            },
+            {
+              "query": "Only 2% of my samples are fraud cases. Should I do anything about that?",
+              "expected": "ml_faq-06",
+              "got": [
+                "ml_faq-25",
+                "ml_faq-21",
+                "ml_faq-39"
+              ]
+            },
+            {
+              "query": "Which methods help me decide which input columns to keep?",
+              "expected": "ml_faq-07",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-37",
+                "ml_faq-07"
+              ]
+            },
+            {
+              "query": "Could adding every column I have actually hurt my model?",
+              "expected": "ml_faq-08",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-08",
+                "ml_faq-20"
+              ]
+            },
+            {
+              "query": "What role does each data split play: train, validation and test?",
+              "expected": "ml_faq-13",
+              "got": [
+                "ml_faq-10",
+                "ml_faq-11",
+                "ml_faq-13"
+              ]
+            },
+            {
+              "query": "How can I tell that my model generalizes poorly?",
+              "expected": "ml_faq-15",
+              "got": [
+                "ml_faq-14",
+                "ml_faq-15",
+                "ml_faq-19"
+              ]
+            },
+            {
+              "query": "When are neural networks worth the extra cost?",
+              "expected": "ml_faq-17",
+              "got": [
+                "ml_faq-30",
+                "ml_faq-17",
+                "ml_faq-23"
+              ]
+            },
+            {
+              "query": "My loss explodes at the start of training. Is my step size too big?",
+              "expected": "ml_faq-23",
+              "got": [
+                "ml_faq-15",
+                "ml_faq-23",
+                "ml_faq-18"
+              ]
+            },
+            {
+              "query": "How do I turn string columns like 'city' into numbers for my model?",
+              "expected": "ml_faq-29",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-07",
+                "ml_faq-03"
+              ]
+            },
+            {
+              "query": "How do I know when to stop training so I don't overtrain?",
+              "expected": "ml_faq-30",
+              "got": [
+                "ml_faq-14",
+                "ml_faq-15",
+                "ml_faq-09"
+              ]
+            },
+            {
+              "query": "How do I visualize high-dimensional data in 2D?",
+              "expected": "ml_faq-32",
+              "got": [
+                "ml_faq-31",
+                "ml_faq-32",
+                "ml_faq-34"
+              ]
+            },
+            {
+              "query": "What should I set up to keep an eye on a model after it goes live?",
+              "expected": "ml_faq-35",
+              "got": [
+                "ml_faq-37",
+                "ml_faq-35",
+                "ml_faq-36"
+              ]
+            },
+            {
+              "query": "How do I find and deal with extreme values in my data?",
+              "expected": "ml_faq-37",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-02",
+                "ml_faq-37"
+              ]
+            }
+          ]
+        }
+      ],
+      "routing": {
+        "threshold": 0.31,
+        "dev_sweep": [
+          {
+            "threshold": 0.3,
+            "kb_recall": 0.9032258064516129,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.9516129032258065,
+            "accuracy": 0.9347826086956522
+          },
+          {
+            "threshold": 0.31,
+            "kb_recall": 0.9032258064516129,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.9516129032258065,
+            "accuracy": 0.9347826086956522
+          },
+          {
+            "threshold": 0.32,
+            "kb_recall": 0.8709677419354839,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.935483870967742,
+            "accuracy": 0.9130434782608695
+          },
+          {
+            "threshold": 0.33,
+            "kb_recall": 0.8709677419354839,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.935483870967742,
+            "accuracy": 0.9130434782608695
+          },
+          {
+            "threshold": 0.34,
+            "kb_recall": 0.8387096774193549,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.9193548387096775,
+            "accuracy": 0.8913043478260869
+          },
+          {
+            "threshold": 0.35,
+            "kb_recall": 0.8064516129032258,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.9032258064516129,
+            "accuracy": 0.8695652173913043
+          },
+          {
+            "threshold": 0.36,
+            "kb_recall": 0.8064516129032258,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.9032258064516129,
+            "accuracy": 0.8695652173913043
+          },
+          {
+            "threshold": 0.37,
+            "kb_recall": 0.8064516129032258,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.9032258064516129,
+            "accuracy": 0.8695652173913043
+          },
+          {
+            "threshold": 0.38,
+            "kb_recall": 0.8064516129032258,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.9032258064516129,
+            "accuracy": 0.8695652173913043
+          },
+          {
+            "threshold": 0.39,
+            "kb_recall": 0.7419354838709677,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.8709677419354839,
+            "accuracy": 0.8260869565217391
+          },
+          {
+            "threshold": 0.4,
+            "kb_recall": 0.7096774193548387,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.8548387096774194,
+            "accuracy": 0.8043478260869565
+          },
+          {
+            "threshold": 0.41,
+            "kb_recall": 0.6451612903225806,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.8225806451612903,
+            "accuracy": 0.7608695652173914
+          },
+          {
+            "threshold": 0.42,
+            "kb_recall": 0.5806451612903226,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.7903225806451613,
+            "accuracy": 0.717391304347826
+          },
+          {
+            "threshold": 0.43,
+            "kb_recall": 0.5483870967741935,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.7741935483870968,
+            "accuracy": 0.6956521739130435
+          },
+          {
+            "threshold": 0.44,
+            "kb_recall": 0.45161290322580644,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.7258064516129032,
+            "accuracy": 0.6304347826086957
+          },
+          {
+            "threshold": 0.45,
+            "kb_recall": 0.41935483870967744,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.7096774193548387,
+            "accuracy": 0.6086956521739131
+          },
+          {
+            "threshold": 0.46,
+            "kb_recall": 0.3870967741935484,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6935483870967742,
+            "accuracy": 0.5869565217391305
+          },
+          {
+            "threshold": 0.47,
+            "kb_recall": 0.3870967741935484,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6935483870967742,
+            "accuracy": 0.5869565217391305
+          },
+          {
+            "threshold": 0.48,
+            "kb_recall": 0.3870967741935484,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6935483870967742,
+            "accuracy": 0.5869565217391305
+          },
+          {
+            "threshold": 0.49,
+            "kb_recall": 0.3870967741935484,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6935483870967742,
+            "accuracy": 0.5869565217391305
+          },
+          {
+            "threshold": 0.5,
+            "kb_recall": 0.3870967741935484,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6935483870967742,
+            "accuracy": 0.5869565217391305
+          },
+          {
+            "threshold": 0.51,
+            "kb_recall": 0.3870967741935484,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6935483870967742,
+            "accuracy": 0.5869565217391305
+          },
+          {
+            "threshold": 0.52,
+            "kb_recall": 0.3225806451612903,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6612903225806451,
+            "accuracy": 0.5434782608695652
+          },
+          {
+            "threshold": 0.53,
+            "kb_recall": 0.2903225806451613,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6451612903225806,
+            "accuracy": 0.5217391304347826
+          },
+          {
+            "threshold": 0.54,
+            "kb_recall": 0.2903225806451613,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6451612903225806,
+            "accuracy": 0.5217391304347826
+          },
+          {
+            "threshold": 0.55,
+            "kb_recall": 0.25806451612903225,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6290322580645161,
+            "accuracy": 0.5
+          },
+          {
+            "threshold": 0.56,
+            "kb_recall": 0.16129032258064516,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5806451612903226,
+            "accuracy": 0.43478260869565216
+          },
+          {
+            "threshold": 0.57,
+            "kb_recall": 0.12903225806451613,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.564516129032258,
+            "accuracy": 0.41304347826086957
+          },
+          {
+            "threshold": 0.58,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.59,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.6,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.61,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.62,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.63,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.64,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.65,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.66,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.67,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.68,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.69,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.7,
+            "kb_recall": 0.03225806451612903,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5161290322580645,
+            "accuracy": 0.34782608695652173
+          },
+          {
+            "threshold": 0.71,
+            "kb_recall": 0.03225806451612903,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5161290322580645,
+            "accuracy": 0.34782608695652173
+          },
+          {
+            "threshold": 0.72,
+            "kb_recall": 0.03225806451612903,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5161290322580645,
+            "accuracy": 0.34782608695652173
+          },
+          {
+            "threshold": 0.73,
+            "kb_recall": 0.03225806451612903,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5161290322580645,
+            "accuracy": 0.34782608695652173
+          },
+          {
+            "threshold": 0.74,
+            "kb_recall": 0.03225806451612903,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5161290322580645,
+            "accuracy": 0.34782608695652173
+          },
+          {
+            "threshold": 0.75,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.76,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.77,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.78,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.79,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.8,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.81,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.82,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.83,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.84,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.85,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.86,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.87,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.88,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.89,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.9,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.91,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.92,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.93,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.94,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.95,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          }
+        ],
+        "test": {
+          "threshold": 0.31,
+          "kb_recall": 0.8064516129032258,
+          "web_recall": 0.9333333333333333,
+          "balanced_accuracy": 0.8698924731182796,
+          "accuracy": 0.8478260869565217,
+          "web_recall_general": 1.0,
+          "web_recall_near_domain": 0.8
+        },
+        "confidence_in_domain": [
+          0.3872,
+          0.4927,
+          0.5117,
+          0.4785,
+          0.5725,
+          0.2475,
+          0.3157,
+          0.2893,
+          0.2772,
+          0.301,
+          0.285,
+          0.2943,
+          0.389,
+          0.7985,
+          0.698,
+          0.3044,
+          0.4569,
+          0.2962,
+          0.551,
+          0.5158,
+          0.5529,
+          0.518,
+          0.5279,
+          0.5203,
+          0.4084,
+          0.4542,
+          0.4356,
+          0.4157,
+          0.5651,
+          0.5167,
+          0.3934,
+          0.6297,
+          0.4244,
+          0.6608,
+          0.7473,
+          0.3176,
+          0.4165,
+          0.6179,
+          0.4099,
+          0.4568,
+          0.6967,
+          0.6189,
+          0.3335,
+          0.3952,
+          0.439,
+          0.6474,
+          0.1499,
+          0.4902,
+          0.5141,
+          0.3582,
+          0.5596,
+          0.4118,
+          0.4485,
+          0.4484,
+          0.5408,
+          0.5177,
+          0.418,
+          0.3239,
+          0.34,
+          0.4823,
+          0.4317,
+          0.4244
+        ],
+        "confidence_out_of_domain": [
+          0.0811,
+          0.2151,
+          0.1486,
+          0.1115,
+          0.1431,
+          0.0568,
+          0.0993,
+          0.1116,
+          0.1334,
+          0.1732,
+          0.0584,
+          0.2574,
+          0.0322,
+          0.1908,
+          0.1543,
+          0.0911,
+          0.1127,
+          0.1521,
+          0.1183,
+          0.1409,
+          0.1716,
+          0.1561,
+          0.0996,
+          0.1267,
+          0.1966,
+          0.0744,
+          0.1758,
+          0.2082,
+          0.2789,
+          0.3907
+        ],
+        "out_of_domain_categories": [
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain"
+        ]
+      }
+    },
+    {
+      "model": "nomic-ai/nomic-embed-text-v1.5",
+      "dim": 768,
+      "model_load_s": 0.26,
+      "ingest_s": 0.64,
+      "chunks": 40,
+      "retrieval": [
+        {
+          "model": "nomic-ai/nomic-embed-text-v1.5",
+          "mode": "dense",
+          "hit@1": 0.6612903225806451,
+          "hit@3": 0.8225806451612904,
+          "hit@5": 0.9032258064516129,
+          "mrr@10": 0.758352534562212,
+          "latency_p50_ms": 8.67,
+          "latency_p95_ms": 9.26,
+          "misses_at_1": [
+            {
+              "query": "Is it worth creating new input variables from the raw columns?",
+              "expected": "ml_faq-04",
+              "got": [
+                "ml_faq-06",
+                "ml_faq-08",
+                "ml_faq-17"
+              ]
+            },
+            {
+              "query": "My table has lots of empty cells. What can I do about them?",
+              "expected": "ml_faq-05",
+              "got": [
+                "ml_faq-09",
+                "ml_faq-37",
+                "ml_faq-05"
+              ]
+            },
+            {
+              "query": "What are good ways to fill in NaNs?",
+              "expected": "ml_faq-05",
+              "got": [
+                "ml_faq-09",
+                "ml_faq-29",
+                "ml_faq-07"
+              ]
+            },
+            {
+              "query": "How can I stop my model from memorizing the training data?",
+              "expected": "ml_faq-09",
+              "got": [
+                "ml_faq-27",
+                "ml_faq-14",
+                "ml_faq-08"
+              ]
+            },
+            {
+              "query": "Is it worth searching for better settings like tree depth or the number of estimators?",
+              "expected": "ml_faq-12",
+              "got": [
+                "ml_faq-09",
+                "ml_faq-17",
+                "ml_faq-07"
+              ]
+            },
+            {
+              "query": "What role does each data split play: train, validation and test?",
+              "expected": "ml_faq-13",
+              "got": [
+                "ml_faq-10",
+                "ml_faq-11",
+                "ml_faq-13"
+              ]
+            },
+            {
+              "query": "How can I tell that my model generalizes poorly?",
+              "expected": "ml_faq-15",
+              "got": [
+                "ml_faq-14",
+                "ml_faq-03",
+                "ml_faq-08"
+              ]
+            },
+            {
+              "query": "My validation score looks too good to be true. Could information be leaking from the target?",
+              "expected": "ml_faq-18",
+              "got": [
+                "ml_faq-15",
+                "ml_faq-18",
+                "ml_faq-13"
+              ]
+            },
+            {
+              "query": "Why must I fit the scaler only on the training data?",
+              "expected": "ml_faq-18",
+              "got": [
+                "ml_faq-15",
+                "ml_faq-03",
+                "ml_faq-14"
+              ]
+            },
+            {
+              "query": "How do I explain predictions to doctors who need to trust them?",
+              "expected": "ml_faq-20",
+              "got": [
+                "ml_faq-37",
+                "ml_faq-26",
+                "ml_faq-18"
+              ]
+            },
+            {
+              "query": "Can you explain the tradeoff between underfitting and overfitting in terms of model complexity?",
+              "expected": "ml_faq-21",
+              "got": [
+                "ml_faq-14",
+                "ml_faq-21",
+                "ml_faq-08"
+              ]
+            },
+            {
+              "query": "My loss explodes at the start of training. Is my step size too big?",
+              "expected": "ml_faq-23",
+              "got": [
+                "ml_faq-15",
+                "ml_faq-23",
+                "ml_faq-14"
+              ]
+            },
+            {
+              "query": "What's the difference between SGD and mini-batch training?",
+              "expected": "ml_faq-24",
+              "got": [
+                "ml_faq-28",
+                "ml_faq-24",
+                "ml_faq-13"
+              ]
+            },
+            {
+              "query": "Can I reuse a pretrained ImageNet network for my own small image dataset?",
+              "expected": "ml_faq-27",
+              "got": [
+                "ml_faq-17",
+                "ml_faq-27",
+                "ml_faq-06"
+              ]
+            },
+            {
+              "query": "What does fine-tuning a pretrained model mean?",
+              "expected": "ml_faq-27",
+              "got": [
+                "ml_faq-14",
+                "ml_faq-12",
+                "ml_faq-13"
+              ]
+            },
+            {
+              "query": "How do I turn string columns like 'city' into numbers for my model?",
+              "expected": "ml_faq-29",
+              "got": [
+                "ml_faq-07",
+                "ml_faq-09",
+                "ml_faq-05"
+              ]
+            },
+            {
+              "query": "How can I compress many correlated features into a few components?",
+              "expected": "ml_faq-32",
+              "got": [
+                "ml_faq-07",
+                "ml_faq-29",
+                "ml_faq-32"
+              ]
+            },
+            {
+              "query": "My model's accuracy dropped months after launch. Could the input data have changed?",
+              "expected": "ml_faq-36",
+              "got": [
+                "ml_faq-19",
+                "ml_faq-03",
+                "ml_faq-14"
+              ]
+            },
+            {
+              "query": "How do I find and deal with extreme values in my data?",
+              "expected": "ml_faq-37",
+              "got": [
+                "ml_faq-09",
+                "ml_faq-37",
+                "ml_faq-03"
+              ]
+            },
+            {
+              "query": "How do I read a table of true positives and false negatives?",
+              "expected": "ml_faq-38",
+              "got": [
+                "ml_faq-26",
+                "ml_faq-25",
+                "ml_faq-37"
+              ]
+            },
+            {
+              "query": "How can a language model answer questions about my private documents without retraining?",
+              "expected": "ml_faq-40",
+              "got": [
+                "ml_faq-35",
+                "ml_faq-27",
+                "ml_faq-40"
+              ]
+            }
+          ]
+        },
+        {
+          "model": "nomic-ai/nomic-embed-text-v1.5",
+          "mode": "hybrid",
+          "hit@1": 0.6774193548387096,
+          "hit@3": 0.8870967741935484,
+          "hit@5": 0.9516129032258065,
+          "mrr@10": 0.7975806451612903,
+          "latency_p50_ms": 9.42,
+          "latency_p95_ms": 9.92,
+          "misses_at_1": [
+            {
+              "query": "Where do I begin when starting a new ML project?",
+              "expected": "ml_faq-01",
+              "got": [
+                "ml_faq-27",
+                "ml_faq-01",
+                "ml_faq-02"
+              ]
+            },
+            {
+              "query": "Does feature scaling matter for random forests?",
+              "expected": "ml_faq-03",
+              "got": [
+                "ml_faq-16",
+                "ml_faq-03",
+                "ml_faq-39"
+              ]
+            },
+            {
+              "query": "Is it worth creating new input variables from the raw columns?",
+              "expected": "ml_faq-04",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-06",
+                "ml_faq-08"
+              ]
+            },
+            {
+              "query": "My table has lots of empty cells. What can I do about them?",
+              "expected": "ml_faq-05",
+              "got": [
+                "ml_faq-09",
+                "ml_faq-38",
+                "ml_faq-37"
+              ]
+            },
+            {
+              "query": "What are good ways to fill in NaNs?",
+              "expected": "ml_faq-05",
+              "got": [
+                "ml_faq-08",
+                "ml_faq-09",
+                "ml_faq-29"
+              ]
+            },
+            {
+              "query": "Which methods help me decide which input columns to keep?",
+              "expected": "ml_faq-07",
+              "got": [
+                "ml_faq-37",
+                "ml_faq-07",
+                "ml_faq-09"
+              ]
+            },
+            {
+              "query": "Is it worth searching for better settings like tree depth or the number of estimators?",
+              "expected": "ml_faq-12",
+              "got": [
+                "ml_faq-09",
+                "ml_faq-13",
+                "ml_faq-17"
+              ]
+            },
+            {
+              "query": "What role does each data split play: train, validation and test?",
+              "expected": "ml_faq-13",
+              "got": [
+                "ml_faq-10",
+                "ml_faq-11",
+                "ml_faq-15"
+              ]
+            },
+            {
+              "query": "How can I tell that my model generalizes poorly?",
+              "expected": "ml_faq-15",
+              "got": [
+                "ml_faq-14",
+                "ml_faq-15",
+                "ml_faq-03"
+              ]
+            },
+            {
+              "query": "When are neural networks worth the extra cost?",
+              "expected": "ml_faq-17",
+              "got": [
+                "ml_faq-30",
+                "ml_faq-25",
+                "ml_faq-17"
+              ]
+            },
+            {
+              "query": "Why must I fit the scaler only on the training data?",
+              "expected": "ml_faq-18",
+              "got": [
+                "ml_faq-15",
+                "ml_faq-18",
+                "ml_faq-14"
+              ]
+            },
+            {
+              "query": "What does high variance mean for a model?",
+              "expected": "ml_faq-21",
+              "got": [
+                "ml_faq-03",
+                "ml_faq-21",
+                "ml_faq-33"
+              ]
+            },
+            {
+              "query": "How should I pick the step size for the Adam optimizer?",
+              "expected": "ml_faq-23",
+              "got": [
+                "ml_faq-24",
+                "ml_faq-23",
+                "ml_faq-12"
+              ]
+            },
+            {
+              "query": "What's the difference between SGD and mini-batch training?",
+              "expected": "ml_faq-24",
+              "got": [
+                "ml_faq-28",
+                "ml_faq-24",
+                "ml_faq-13"
+              ]
+            },
+            {
+              "query": "Can I reuse a pretrained ImageNet network for my own small image dataset?",
+              "expected": "ml_faq-27",
+              "got": [
+                "ml_faq-17",
+                "ml_faq-27",
+                "ml_faq-06"
+              ]
+            },
+            {
+              "query": "How do I turn string columns like 'city' into numbers for my model?",
+              "expected": "ml_faq-29",
+              "got": [
+                "ml_faq-05",
+                "ml_faq-07",
+                "ml_faq-09"
+              ]
+            },
+            {
+              "query": "How can I compress many correlated features into a few components?",
+              "expected": "ml_faq-32",
+              "got": [
+                "ml_faq-07",
+                "ml_faq-32",
+                "ml_faq-29"
+              ]
+            },
+            {
+              "query": "My model's accuracy dropped months after launch. Could the input data have changed?",
+              "expected": "ml_faq-36",
+              "got": [
+                "ml_faq-19",
+                "ml_faq-36",
+                "ml_faq-03"
+              ]
+            },
+            {
+              "query": "How do I find and deal with extreme values in my data?",
+              "expected": "ml_faq-37",
+              "got": [
+                "ml_faq-09",
+                "ml_faq-02",
+                "ml_faq-05"
+              ]
+            },
+            {
+              "query": "How do I read a table of true positives and false negatives?",
+              "expected": "ml_faq-38",
+              "got": [
+                "ml_faq-26",
+                "ml_faq-38",
+                "ml_faq-25"
+              ]
+            }
+          ]
+        }
+      ],
+      "routing": {
+        "threshold": 0.6,
+        "dev_sweep": [
+          {
+            "threshold": 0.3,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.31,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.32,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.33,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.34,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.35,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.36,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.37,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.38,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.39,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.4,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.41,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.42,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.43,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.44,
+            "kb_recall": 1.0,
+            "web_recall": 0.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.6739130434782609
+          },
+          {
+            "threshold": 0.45,
+            "kb_recall": 1.0,
+            "web_recall": 0.06666666666666667,
+            "balanced_accuracy": 0.5333333333333333,
+            "accuracy": 0.6956521739130435
+          },
+          {
+            "threshold": 0.46,
+            "kb_recall": 1.0,
+            "web_recall": 0.06666666666666667,
+            "balanced_accuracy": 0.5333333333333333,
+            "accuracy": 0.6956521739130435
+          },
+          {
+            "threshold": 0.47,
+            "kb_recall": 1.0,
+            "web_recall": 0.13333333333333333,
+            "balanced_accuracy": 0.5666666666666667,
+            "accuracy": 0.717391304347826
+          },
+          {
+            "threshold": 0.48,
+            "kb_recall": 1.0,
+            "web_recall": 0.2,
+            "balanced_accuracy": 0.6,
+            "accuracy": 0.7391304347826086
+          },
+          {
+            "threshold": 0.49,
+            "kb_recall": 1.0,
+            "web_recall": 0.26666666666666666,
+            "balanced_accuracy": 0.6333333333333333,
+            "accuracy": 0.7608695652173914
+          },
+          {
+            "threshold": 0.5,
+            "kb_recall": 1.0,
+            "web_recall": 0.26666666666666666,
+            "balanced_accuracy": 0.6333333333333333,
+            "accuracy": 0.7608695652173914
+          },
+          {
+            "threshold": 0.51,
+            "kb_recall": 1.0,
+            "web_recall": 0.3333333333333333,
+            "balanced_accuracy": 0.6666666666666666,
+            "accuracy": 0.782608695652174
+          },
+          {
+            "threshold": 0.52,
+            "kb_recall": 1.0,
+            "web_recall": 0.6666666666666666,
+            "balanced_accuracy": 0.8333333333333333,
+            "accuracy": 0.8913043478260869
+          },
+          {
+            "threshold": 0.53,
+            "kb_recall": 1.0,
+            "web_recall": 0.8666666666666667,
+            "balanced_accuracy": 0.9333333333333333,
+            "accuracy": 0.9565217391304348
+          },
+          {
+            "threshold": 0.54,
+            "kb_recall": 1.0,
+            "web_recall": 0.8666666666666667,
+            "balanced_accuracy": 0.9333333333333333,
+            "accuracy": 0.9565217391304348
+          },
+          {
+            "threshold": 0.55,
+            "kb_recall": 1.0,
+            "web_recall": 0.8666666666666667,
+            "balanced_accuracy": 0.9333333333333333,
+            "accuracy": 0.9565217391304348
+          },
+          {
+            "threshold": 0.56,
+            "kb_recall": 1.0,
+            "web_recall": 0.8666666666666667,
+            "balanced_accuracy": 0.9333333333333333,
+            "accuracy": 0.9565217391304348
+          },
+          {
+            "threshold": 0.57,
+            "kb_recall": 1.0,
+            "web_recall": 0.8666666666666667,
+            "balanced_accuracy": 0.9333333333333333,
+            "accuracy": 0.9565217391304348
+          },
+          {
+            "threshold": 0.58,
+            "kb_recall": 1.0,
+            "web_recall": 0.9333333333333333,
+            "balanced_accuracy": 0.9666666666666667,
+            "accuracy": 0.9782608695652174
+          },
+          {
+            "threshold": 0.59,
+            "kb_recall": 0.967741935483871,
+            "web_recall": 0.9333333333333333,
+            "balanced_accuracy": 0.9505376344086022,
+            "accuracy": 0.9565217391304348
+          },
+          {
+            "threshold": 0.6,
+            "kb_recall": 0.967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.9838709677419355,
+            "accuracy": 0.9782608695652174
+          },
+          {
+            "threshold": 0.61,
+            "kb_recall": 0.9354838709677419,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.967741935483871,
+            "accuracy": 0.9565217391304348
+          },
+          {
+            "threshold": 0.62,
+            "kb_recall": 0.8709677419354839,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.935483870967742,
+            "accuracy": 0.9130434782608695
+          },
+          {
+            "threshold": 0.63,
+            "kb_recall": 0.8064516129032258,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.9032258064516129,
+            "accuracy": 0.8695652173913043
+          },
+          {
+            "threshold": 0.64,
+            "kb_recall": 0.8064516129032258,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.9032258064516129,
+            "accuracy": 0.8695652173913043
+          },
+          {
+            "threshold": 0.65,
+            "kb_recall": 0.7096774193548387,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.8548387096774194,
+            "accuracy": 0.8043478260869565
+          },
+          {
+            "threshold": 0.66,
+            "kb_recall": 0.6451612903225806,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.8225806451612903,
+            "accuracy": 0.7608695652173914
+          },
+          {
+            "threshold": 0.67,
+            "kb_recall": 0.5806451612903226,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.7903225806451613,
+            "accuracy": 0.717391304347826
+          },
+          {
+            "threshold": 0.68,
+            "kb_recall": 0.5806451612903226,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.7903225806451613,
+            "accuracy": 0.717391304347826
+          },
+          {
+            "threshold": 0.69,
+            "kb_recall": 0.5806451612903226,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.7903225806451613,
+            "accuracy": 0.717391304347826
+          },
+          {
+            "threshold": 0.7,
+            "kb_recall": 0.4838709677419355,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.7419354838709677,
+            "accuracy": 0.6521739130434783
+          },
+          {
+            "threshold": 0.71,
+            "kb_recall": 0.3225806451612903,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6612903225806451,
+            "accuracy": 0.5434782608695652
+          },
+          {
+            "threshold": 0.72,
+            "kb_recall": 0.2903225806451613,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6451612903225806,
+            "accuracy": 0.5217391304347826
+          },
+          {
+            "threshold": 0.73,
+            "kb_recall": 0.22580645161290322,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.6129032258064516,
+            "accuracy": 0.4782608695652174
+          },
+          {
+            "threshold": 0.74,
+            "kb_recall": 0.1935483870967742,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5967741935483871,
+            "accuracy": 0.45652173913043476
+          },
+          {
+            "threshold": 0.75,
+            "kb_recall": 0.1935483870967742,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5967741935483871,
+            "accuracy": 0.45652173913043476
+          },
+          {
+            "threshold": 0.76,
+            "kb_recall": 0.16129032258064516,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5806451612903226,
+            "accuracy": 0.43478260869565216
+          },
+          {
+            "threshold": 0.77,
+            "kb_recall": 0.12903225806451613,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.564516129032258,
+            "accuracy": 0.41304347826086957
+          },
+          {
+            "threshold": 0.78,
+            "kb_recall": 0.12903225806451613,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.564516129032258,
+            "accuracy": 0.41304347826086957
+          },
+          {
+            "threshold": 0.79,
+            "kb_recall": 0.0967741935483871,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5483870967741935,
+            "accuracy": 0.391304347826087
+          },
+          {
+            "threshold": 0.8,
+            "kb_recall": 0.06451612903225806,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.532258064516129,
+            "accuracy": 0.3695652173913043
+          },
+          {
+            "threshold": 0.81,
+            "kb_recall": 0.03225806451612903,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5161290322580645,
+            "accuracy": 0.34782608695652173
+          },
+          {
+            "threshold": 0.82,
+            "kb_recall": 0.03225806451612903,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5161290322580645,
+            "accuracy": 0.34782608695652173
+          },
+          {
+            "threshold": 0.83,
+            "kb_recall": 0.03225806451612903,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5161290322580645,
+            "accuracy": 0.34782608695652173
+          },
+          {
+            "threshold": 0.84,
+            "kb_recall": 0.03225806451612903,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5161290322580645,
+            "accuracy": 0.34782608695652173
+          },
+          {
+            "threshold": 0.85,
+            "kb_recall": 0.03225806451612903,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5161290322580645,
+            "accuracy": 0.34782608695652173
+          },
+          {
+            "threshold": 0.86,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.87,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.88,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.89,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.9,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.91,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.92,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.93,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.94,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          },
+          {
+            "threshold": 0.95,
+            "kb_recall": 0.0,
+            "web_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.32608695652173914
+          }
+        ],
+        "test": {
+          "threshold": 0.6,
+          "kb_recall": 0.967741935483871,
+          "web_recall": 0.9333333333333333,
+          "balanced_accuracy": 0.9505376344086022,
+          "accuracy": 0.9565217391304348,
+          "web_recall_general": 1.0,
+          "web_recall_near_domain": 0.8
+        },
+        "confidence_in_domain": [
+          0.7679,
+          0.7603,
+          0.6948,
+          0.7676,
+          0.7054,
+          0.6174,
+          0.6446,
+          0.6029,
+          0.6285,
+          0.6829,
+          0.697,
+          0.6916,
+          0.6554,
+          0.832,
+          0.7882,
+          0.6335,
+          0.6647,
+          0.6976,
+          0.7218,
+          0.776,
+          0.7562,
+          0.754,
+          0.7228,
+          0.754,
+          0.7075,
+          0.7028,
+          0.6658,
+          0.6894,
+          0.7973,
+          0.7402,
+          0.6037,
+          0.7582,
+          0.7015,
+          0.7075,
+          0.8058,
+          0.6413,
+          0.6295,
+          0.6133,
+          0.7113,
+          0.6653,
+          0.8504,
+          0.7072,
+          0.6974,
+          0.6379,
+          0.6571,
+          0.7201,
+          0.5876,
+          0.7325,
+          0.7064,
+          0.6651,
+          0.7386,
+          0.6806,
+          0.6152,
+          0.7277,
+          0.7001,
+          0.7306,
+          0.6416,
+          0.6709,
+          0.6484,
+          0.6475,
+          0.614,
+          0.588
+        ],
+        "confidence_out_of_domain": [
+          0.4657,
+          0.4688,
+          0.5152,
+          0.4756,
+          0.5161,
+          0.427,
+          0.4404,
+          0.4908,
+          0.5231,
+          0.467,
+          0.5113,
+          0.5492,
+          0.4791,
+          0.5619,
+          0.5256,
+          0.4663,
+          0.503,
+          0.4937,
+          0.526,
+          0.5409,
+          0.5117,
+          0.5237,
+          0.4803,
+          0.5192,
+          0.5137,
+          0.5483,
+          0.573,
+          0.5407,
+          0.5945,
+          0.6182
+        ],
+        "out_of_domain_categories": [
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "general",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain",
+          "near_domain"
+        ]
+      }
+    }
+  ],
+  "reload_cost": {
+    "model": "BAAI/bge-base-en-v1.5",
+    "reload_per_call_ms": 69.3,
+    "loaded_once_ms": 9.42,
+    "speedup": 7.4
+  }
+}

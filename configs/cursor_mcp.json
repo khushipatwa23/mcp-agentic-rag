@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "agentic-rag": {
+      "command": "/ABSOLUTE/PATH/TO/mcp-agentic-rag/.venv/bin/agentic-rag-server"
+    },
+    "agentic-rag-http": {
+      "url": "http://127.0.0.1:8000/mcp"
+    }
+  }
+}

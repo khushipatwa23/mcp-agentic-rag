@@ -1,0 +1,30 @@
+{"query": "Who won the 2022 FIFA World Cup?", "category": "general"}
+{"query": "What is the capital of Australia?", "category": "general"}
+{"query": "How long should I boil an egg for a runny yolk?", "category": "general"}
+{"query": "What's the weather forecast for Tokyo this weekend?", "category": "general"}
+{"query": "What is the current price of Bitcoin?", "category": "general"}
+{"query": "Who wrote Pride and Prejudice?", "category": "general"}
+{"query": "How many moons does Jupiter have?", "category": "general"}
+{"query": "What are the opening hours of the Louvre?", "category": "general"}
+{"query": "How do I renew a US passport?", "category": "general"}
+{"query": "What are the best hiking trails near Denver?", "category": "general"}
+{"query": "What is the population of India?", "category": "general"}
+{"query": "How do I fix a leaking kitchen faucet?", "category": "general"}
+{"query": "When was the Eiffel Tower built?", "category": "general"}
+{"query": "What are the symptoms of vitamin D deficiency?", "category": "general"}
+{"query": "How do you say 'good morning' in Japanese?", "category": "general"}
+{"query": "Who is the current CEO of Microsoft?", "category": "general"}
+{"query": "What time zone is New Zealand in?", "category": "general"}
+{"query": "How do I make a sourdough starter?", "category": "general"}
+{"query": "What were the main causes of World War I?", "category": "general"}
+{"query": "What's a good budget laptop for students?", "category": "general"}
+{"query": "What's new in the latest PyTorch release?", "category": "near_domain"}
+{"query": "Who are the authors of the 'Attention Is All You Need' paper?", "category": "near_domain"}
+{"query": "How much does an NVIDIA H100 GPU cost?", "category": "near_domain"}
+{"query": "How do I install CUDA drivers on Ubuntu?", "category": "near_domain"}
+{"query": "How do I fix a 'CUDA out of memory' error in PyTorch?", "category": "near_domain"}
+{"query": "How do I merge two DataFrames in pandas?", "category": "near_domain"}
+{"query": "What is the syntax for a list comprehension in Python?", "category": "near_domain"}
+{"query": "Which company created the Llama language models?", "category": "near_domain"}
+{"query": "What is the top accuracy on the ImageNet leaderboard today?", "category": "near_domain"}
+{"query": "How do I set up a Kubernetes cluster on AWS?", "category": "near_domain"}
